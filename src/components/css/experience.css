@@ -1,0 +1,104 @@
+/* experience.css — minimal dark timeline */
+.experience-timeline {
+  position: relative;
+  margin: 24px 0 40px;
+}
+
+.exp-card {
+  display: grid;
+  grid-template-columns: 28px 1fr;
+  gap: 12px;
+  padding: 12px 0;
+}
+
+.exp-left {
+  position: relative;
+}
+.exp-dot {
+  width: 12px; height: 12px; border-radius: 50%;
+  background: #7aa2ff;
+  box-shadow: 0 0 18px rgba(122,162,255,0.6);
+  margin-top: 6px;
+}
+.exp-rail {
+  position: absolute; top: 24px; bottom: -12px; left: 5px; width: 2px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.2), rgba(255,255,255,0.06));
+}
+
+.exp-body {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 14px;
+  padding: 12px 14px;
+}
+
+.exp-header {
+  display: flex; align-items: baseline; justify-content: space-between;
+  gap: 12px; margin-bottom: 4px;
+}
+.exp-company { margin: 0; font-weight: 800; color: #e6edf3; }
+.exp-time { color: #94a3b8; font-size: 0.9rem; }
+
+.exp-role { font-weight: 700; color: #a5b8ff; margin-bottom: 6px; }
+.exp-details { color: #b5c0cf; margin: 0 0 8px; }
+
+.exp-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.exp-badge { border: 1px solid rgba(255,255,255,0.12); }
+.project-tags { margin-top: 8px; }
+
+/* subtle text */
+.muted { color: #9aa8bf; }
+/* css/Project.css */
+.project-card {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 14px;
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  height: 100%; /* make cards equal height */
+  width: 30%; /* make cards equal height */
+  display: flex;
+  flex-direction: column;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(0,0,0,0.35);
+}
+
+.project-card img {
+  width: 100%;
+  height: 220px; /* taller image gives visual weight */
+  object-fit: cover;
+}
+
+.project-card .card-body {
+  flex: 1;
+  padding: 1rem 1.25rem 1.25rem;
+}
+
+.project-card .card-title {
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: #a5b8ff;
+  margin-bottom: 0.5rem;
+}
+
+.project-card .card-text {
+  color: #b5c0cf;
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.project-tags {
+  margin-top: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.project {
+  padding: 80px 0;
+  background: linear-gradient(180deg, #0b0d12 0%, #0d1117 100%);
+  color: #e6edf3;
+}

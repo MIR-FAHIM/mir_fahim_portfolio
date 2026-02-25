@@ -1,0 +1,130 @@
+.milestone-container {
+  padding: 64px 0;
+  color: #e6edf3;
+  background: linear-gradient(180deg, #0d1117 0%, #0b0d12 100%);
+}
+
+.milestone-title {
+  font-weight: 800;
+  margin: 0 0 24px;
+   color: #e6edf3;
+  letter-spacing: 0.2px;
+}
+
+.timeline {
+  position: relative;
+  margin-left: 8px;
+}
+
+.milestone-card {
+  display: grid;
+  grid-template-columns: 96px 1fr;
+  gap: 16px;
+  position: relative;
+  padding: 18px 16px 18px 0;
+}
+
+.milestone-left {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.milestone-left::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: -8px;
+  width: 2px;
+  background: linear-gradient(
+    to bottom,
+    var(--milestone-color),
+    rgba(255,255,255,0.1)
+  );
+  transform: translateX(0);
+}
+
+.year-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 64px;
+  height: 32px;
+  border-radius: 999px;
+  font-weight: 800;
+  font-size: 0.9rem;
+  color: #0b0d12;
+  background: var(--milestone-color);
+  margin-top: -4px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+}
+
+.rail-dot {
+  position: absolute;
+  top: 38px;
+  width: 12px; height: 12px;
+  border-radius: 50%;
+  background: var(--milestone-color);
+  box-shadow: 0 0 24px var(--milestone-color);
+}
+
+.milestone-body {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-left: 3px solid var(--milestone-color);
+  border-radius: 14px;
+  padding: 14px 16px;
+  transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+}
+
+.milestone-body:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+  border-color: var(--milestone-color);
+}
+
+.milestone-icon-wrap {
+  float: right;
+  margin-left: 10px;
+  opacity: 0.9;
+}
+.milestone-icon { width: 22px; height: 22px; }
+
+.milestone-heading {
+  margin: 0 0 6px;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+}
+.milestone-heading a {
+  color: #e6edf3;
+  text-decoration: none;
+  border-bottom: 1px dashed rgba(255,255,255,0.2);
+}
+.milestone-heading a:hover {
+  border-bottom-color: var(--milestone-color);
+}
+
+.milestone-desc {
+  margin: 0 0 10px;
+  color: #b5c0cf;
+}
+
+.tag-row {
+  display: flex; flex-wrap: wrap;
+  gap: 8px; padding: 0; margin: 0;
+  list-style: none;
+}
+.tag-chip {
+  font-size: 0.78rem;
+  font-weight: 700;
+  border: 1px solid rgba(255,255,255,0.14);
+  background: rgba(255,255,255,0.03);
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+@media (max-width: 768px) {
+  .milestone-card { grid-template-columns: 72px 1fr; }
+  .year-badge { min-width: 56px; }
+}

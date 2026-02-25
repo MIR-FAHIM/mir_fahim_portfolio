@@ -1,0 +1,90 @@
+/* css/Skills.css */
+.skills-section {
+  padding: 72px 0;
+  background: linear-gradient(180deg, #0d1117 0%, #0b0d12 100%);
+  color: #e6edf3;
+}
+
+.link-accent { color: #a5b8ff; text-decoration: underline; text-underline-offset: 3px; }
+.link-accent:hover { color: #c7d6ff; }
+
+.stat-card {
+  border: 1px solid rgba(255,255,255,0.08);
+  background: rgba(255,255,255,0.03);
+  border-radius: 14px;
+}
+.stat-value { font-size: 1.35rem; font-weight: 800; }
+.stat-label { font-size: 0.85rem; }
+
+.strength-card, .skill-card {
+  border: 1px solid rgba(255,255,255,0.08);
+  background: rgba(255,255,255,0.03);
+  border-radius: 16px;
+}
+
+.strength-icon { font-size: 1.4rem; margin-bottom: 6px; }
+
+.skill-bar .progress-bar {
+  background: linear-gradient(90deg, #7aa2ff, #6f42c1);
+  font-weight: 700;
+}
+
+table thead th {
+  border-bottom-color: rgba(255,255,255,0.15) !important;
+}
+table tbody td, table tbody th {
+  border-top-color: rgba(255,255,255,0.08) !important;
+}
+/* css/Skills.css — additions */
+.skill-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.skill-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-top: 1px solid rgba(255,255,255,0.08);
+}
+.skill-row:first-child { border-top: 0; }
+.title {
+  font-weight: 800;
+  margin: 0 0 24px;
+  letter-spacing: 0.2px;
+}
+
+/* //tabkl */
+
+
+/* css/Skills.css — additions for offers */
+.offer-list {
+  list-style: none;
+  padding: 0;
+  margin: 6px 0 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+}
+@media (min-width: 768px) {
+  .offer-list { grid-template-columns: 1fr 1fr; }
+}
+.offer-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1px solid rgba(255,255,255,0.08);
+  background: rgba(255,255,255,0.03);
+  border-radius: 12px;
+}
+.offer-icon { font-size: 1.1rem; line-height: 1.1; }
+.offer-text { color: #a8b2c7; }
+
+.skill-list { list-style: none; padding: 0; margin: 0; }
+.skill-row {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 10px 0; border-top: 1px solid rgba(255,255,255,0.08);
+}
+.skill-row:first-child { border-top: 0; }
