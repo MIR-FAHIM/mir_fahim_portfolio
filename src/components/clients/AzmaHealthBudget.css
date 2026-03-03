@@ -1,0 +1,358 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap");
+
+:root {
+  --azma-bg: #f4f7fb;
+  --azma-card: #ffffff;
+  --azma-ink: #0c1324;
+  --azma-muted: #4c556b;
+  --azma-accent: #0f7c76;
+  --azma-accent-2: #e1902b;
+  --azma-accent-soft: rgba(15, 124, 118, 0.12);
+  --azma-border: rgba(12, 19, 36, 0.08);
+  --azma-shadow: 0 24px 50px rgba(12, 19, 36, 0.12);
+}
+
+.azma-budget {
+  background:
+    radial-gradient(circle at 15% 10%, rgba(225, 144, 43, 0.18), transparent 45%),
+    radial-gradient(circle at 80% 0%, rgba(15, 124, 118, 0.2), transparent 40%),
+    linear-gradient(180deg, #f7f9fc 0%, #eef4f8 50%, #e9f0f6 100%);
+  color: var(--azma-ink);
+  padding: 100px 0 110px;
+  font-family: "Manrope", "Space Grotesk", sans-serif;
+}
+
+.azma-budget__header {
+  max-width: 900px;
+  margin: 0 auto 50px;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.azma-budget__eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.28em;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--azma-accent);
+  margin-bottom: 14px;
+}
+
+.azma-budget__title {
+  font-family: "Space Grotesk", "Manrope", sans-serif;
+  font-size: clamp(2.2rem, 3.4vw, 3.4rem);
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+.azma-budget__subtitle {
+  color: var(--azma-muted);
+  font-size: 1.05rem;
+  margin: 0 auto;
+  max-width: 680px;
+}
+
+.azma-budget__packages {
+  max-width: 1150px;
+  margin: 0 auto 30px;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.azma-budget__card {
+  background: var(--azma-card);
+  border-radius: 22px;
+  border: 1px solid var(--azma-border);
+  box-shadow: var(--azma-shadow);
+  padding: 28px 26px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  animation: azma-rise 0.6s ease both;
+}
+
+.azma-budget__card:nth-child(2) {
+  transform: translateY(-8px);
+  border: 1px solid rgba(15, 124, 118, 0.2);
+}
+
+.azma-budget__card:nth-child(3) {
+  transform: translateY(6px);
+}
+
+.azma-budget__card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.azma-budget__card-label {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--azma-accent-2);
+  margin-bottom: 8px;
+}
+
+.azma-budget__card-title {
+  font-family: "Space Grotesk", "Manrope", sans-serif;
+  font-size: 1.45rem;
+  margin: 0;
+}
+
+.azma-budget__price {
+  text-align: right;
+  background: var(--azma-accent-soft);
+  padding: 10px 14px;
+  border-radius: 12px;
+  display: inline-flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 96px;
+}
+
+.azma-budget__price-value {
+  font-family: "Space Grotesk", "Manrope", sans-serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--azma-accent);
+}
+
+.azma-budget__price-text {
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: var(--azma-muted);
+}
+
+.azma-budget__card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.azma-budget__timeline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: rgba(12, 19, 36, 0.04);
+  border: 1px solid rgba(12, 19, 36, 0.08);
+}
+
+.azma-budget__timeline-label {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-weight: 700;
+  color: var(--azma-muted);
+}
+
+.azma-budget__timeline-value {
+  font-family: "Space Grotesk", "Manrope", sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--azma-ink);
+}
+
+.azma-budget__group {
+  background: rgba(12, 19, 36, 0.03);
+  border-radius: 16px;
+  padding: 16px 16px 14px;
+  border: 1px dashed rgba(12, 19, 36, 0.12);
+}
+
+.azma-budget__group-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.azma-budget__group-index {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--azma-accent);
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.azma-budget__group h3 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.azma-budget__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.azma-budget__list li {
+  position: relative;
+  padding-left: 20px;
+  font-size: 0.95rem;
+  color: var(--azma-muted);
+}
+
+.azma-budget__list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: linear-gradient(120deg, var(--azma-accent), var(--azma-accent-2));
+}
+
+.azma-budget__footer {
+  max-width: 900px;
+  margin: 10px auto 0;
+  text-align: center;
+  padding: 10px 20px 0;
+  color: var(--azma-muted);
+}
+
+.azma-budget__summary {
+  max-width: 900px;
+  margin: 10px auto 30px;
+  padding: 0 20px;
+}
+
+.azma-budget__summary-card {
+  background: linear-gradient(120deg, rgba(15, 124, 118, 0.12), rgba(225, 144, 43, 0.12));
+  border-radius: 18px;
+  padding: 22px 24px;
+  border: 1px solid rgba(15, 124, 118, 0.2);
+  box-shadow: 0 18px 36px rgba(12, 19, 36, 0.1);
+  text-align: center;
+}
+
+.azma-budget__summary-title {
+  margin: 0 0 16px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--azma-ink);
+}
+
+.azma-budget__summary-items {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.azma-budget__summary-label {
+  display: block;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: var(--azma-muted);
+  margin-bottom: 6px;
+  font-weight: 700;
+}
+
+.azma-budget__summary-value {
+  font-family: "Space Grotesk", "Manrope", sans-serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--azma-accent);
+}
+
+.azma-budget__stack {
+  max-width: 900px;
+  margin: 0 auto 30px;
+  padding: 0 20px;
+}
+
+.azma-budget__stack-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 22px 24px;
+  border: 1px solid var(--azma-border);
+  box-shadow: 0 16px 34px rgba(12, 19, 36, 0.1);
+}
+
+.azma-budget__stack-title {
+  margin: 0 0 14px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--azma-ink);
+}
+
+.azma-budget__stack-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 10px;
+}
+
+.azma-budget__stack-list li {
+  position: relative;
+  padding-left: 20px;
+  font-size: 0.98rem;
+  color: var(--azma-muted);
+}
+
+.azma-budget__stack-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: linear-gradient(120deg, var(--azma-accent), var(--azma-accent-2));
+}
+
+@keyframes azma-rise {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 1024px) {
+  .azma-budget__packages {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .azma-budget {
+    padding: 80px 0 90px;
+  }
+
+  .azma-budget__packages {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .azma-budget__card:nth-child(2),
+  .azma-budget__card:nth-child(3) {
+    transform: none;
+  }
+
+  .azma-budget__summary-items {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

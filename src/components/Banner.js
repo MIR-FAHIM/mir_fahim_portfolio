@@ -140,7 +140,8 @@ export const Banner = () => {
                   <span className="resume-highlight">Laravel APIs</span>, and{" "}
                   <span className="resume-highlight">React web apps</span>. Currently working at the fintech company{" "}
                   <span className="resume-highlight">PayStation</span> as Lead App Developer.
-                  <span className="resume-highlight">He </span> is capable to develop your Android and iOS Applications, Websites and Web Applications, Your backend technologies and server management.
+                  <span className="resume-highlight">He </span> is capable to develop your Android and iOS Applications, Websites and Web Applications, Your backend technologies and server management with
+                 <span className="resume-highlight">360 *</span> Software Development Support.
                 </p>
               </div>
             </Col>
